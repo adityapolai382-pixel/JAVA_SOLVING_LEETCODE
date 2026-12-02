@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0412-fizz-buzz) |
+| [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
+| [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
 |  |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
 |  |
@@ -211,4 +214,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
