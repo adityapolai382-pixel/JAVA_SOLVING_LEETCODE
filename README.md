@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1470-shuffle-the-array) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+| [1357-apply-discount-every-n-orders](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1512-number-of-good-pairs](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1512-number-of-good-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3934-smallest-unique-subarray) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
