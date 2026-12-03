@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0283-move-zeroes) |
+| [0416-partition-equal-subset-sum](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [0485-max-consecutive-ones](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0485-max-consecutive-ones) |
 | [0724-find-pivot-index](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0724-find-pivot-index) |
 | [0867-transpose-matrix](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0867-transpose-matrix) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0416-partition-equal-subset-sum](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
@@ -237,4 +239,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
