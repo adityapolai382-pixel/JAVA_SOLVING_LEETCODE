@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0283-move-zeroes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Divide and Conquer
 |  |
 | ------- |
