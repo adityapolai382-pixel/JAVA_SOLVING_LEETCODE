@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1672-richest-customer-wealth](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1929-concatenation-of-array) |
+| [2256-minimum-average-difference](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/2256-minimum-average-difference) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2256-minimum-average-difference](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/2256-minimum-average-difference) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
