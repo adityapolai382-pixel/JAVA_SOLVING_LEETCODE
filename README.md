@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0283-move-zeroes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## Divide and Conquer
 |  |
 | ------- |
