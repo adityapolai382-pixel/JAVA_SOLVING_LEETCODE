@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0027-remove-element) |
 | [0169-majority-element](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0169-majority-element) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
