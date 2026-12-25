@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0412-fizz-buzz) |
 | [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -284,4 +285,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
