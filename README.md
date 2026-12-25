@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0412-fizz-buzz) |
+| [0672-bulb-switcher-ii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Search
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1486-xor-operation-in-an-array) |
 ## Two Pointers
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
