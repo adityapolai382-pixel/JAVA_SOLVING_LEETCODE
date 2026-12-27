@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [3360-stone-removal-game](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3894-traffic-signal-color](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
@@ -181,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3894-traffic-signal-color](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
