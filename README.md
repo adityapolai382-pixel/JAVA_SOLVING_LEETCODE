@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3934-smallest-unique-subarray) |
 ## Bit Manipulation
@@ -318,4 +319,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/adityapolai382-pixel/JAVA_SOLVING_LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
